@@ -38,7 +38,9 @@ A folder has been created to save test scripts in - `myservice-prototype/test-sc
 
 This is useful if the script is being used for a demonstration either to a new client or to new developer.
 
-...
+Press the 'change speed button' and adjust.
+
+
 
 ### Amending existing scripts
 
