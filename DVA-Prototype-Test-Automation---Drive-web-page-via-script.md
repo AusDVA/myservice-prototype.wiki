@@ -49,12 +49,13 @@ Press the 'change speed button' and adjust.
 This is useful if an existing script is incomplete, or the existing script gets you to a "fork in the road" and you want to add new steps.  In which case you would want to copy the existing script with a new name indicating what it achieves in the app.
 
 There is no easy way to do this, however it can be done.
-1. Play the 'base' test case that you wish to add to
-2. Create a new test cases
-3. Record the new steps (and Stop)
-4. Go in to the new test case and copy each command one-by-one and paste in to the 'base' test case (or perhaps create a copy of that).
-----
-# Questions
 
-* Change speed
-* Edit existing scripts
+1. Firstly treat the smallest atomic unit as a Test Suite since you can copy suites but not the test cases within them
+2. Open the 'base' test suite that you wish to amend
+<img src="https://github.com/AusDVA/myservice-prototype/blob/2018-May/docs/images/katalon/02.Open.png" align="center" height="500" alt="Open Button"/><br/>
+3. Right-click on the test suite and 'save as' as the new suite's name (the name should reflect the new purpose)
+4. If required rename the suite's test cases that you wish to amend
+5. Add a new test case - it is a temporary container for the new steps
+3. Record the new steps (and Stop)
+4. Go in to the new test case and copy each command one-by-one and paste in to the other test case
+5. Right-click on the new Test Suite and `Close Test Suite` and answer `Yes` to *Do you want to save this test suite?*
