@@ -26,15 +26,13 @@ A decent tutorial for this is at DZone - [https://dzone.com/articles/execute-aut
 
 A folder has been created to save test scripts in - `myservice-prototype/test-scripts` in [https://github.com/AusDVA/myservice-prototype](https://github.com/AusDVA/myservice-prototype).  Although this means that the scripts are version controlled, developers should not feel the need to maintain them with updates for new functionality.  Whilst they work they are useful.  But the effort to maintain could be too great.  Instead remove or overwrite with a new script.
 
-## Installation and instructions
-
-### Replaying existing scripts
+## Replaying existing scripts
 1. Simply open your web browser of choice (Firefox or Chrome are the only choices I believe) and install the Katalon Recorder extension.
 2. Press the Katalon button on the browsers tool bar and its window should open.
 3. Next press the Test Suites Open button (the folder) and navigate to the test-scripts directory.  
 4. Open the appropriate test script and hit play.  This will exercise the UI and get the application in to some state described in the test script.
 
-### Changing replay speed
+## Changing replay speed
 
 This is useful if the script is being used for a demonstration either to a new client or to new developer.
 
@@ -44,7 +42,7 @@ Press the 'change speed button' and adjust.
 
 <img src="https://github.com/AusDVA/myservice-prototype/blob/2018-May/test-scripts/katalon/01.ChangeSpeedControl.png" align="center" height="500" alt="Change Speed Control"/>
 
-### Amending existing scripts
+## Amending existing scripts
 
 This is useful if an existing script is incomplete, or the existing script gets you to a "fork in the road" and you want to add new steps.  In which case you would want to copy the existing script with a new name indicating what it achieves in the app.
 
