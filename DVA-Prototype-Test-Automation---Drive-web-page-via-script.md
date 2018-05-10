@@ -40,9 +40,9 @@ This is useful if the script is being used for a demonstration either to a new c
 
 Press the 'change speed button' and adjust.
 
-<img src="https://github.com/AusDVA/myservice-prototype/blob/2018-May/docs/images/katalon/01.ChangeSpeed.png" align="center" height="500" alt="Change Speed Button"/>
+<img src="https://github.com/AusDVA/myservice-prototype/blob/2018-May/test-scripts/katalon/01.ChangeSpeed.png" align="center" height="500" alt="Change Speed Button"/>
 
-<img src="https://github.com/AusDVA/myservice-prototype/blob/2018-May/docs/images/katalon/01.ChangeSpeedControl.png" align="center" height="500" alt="Change Speed Control"/>
+<img src="https://github.com/AusDVA/myservice-prototype/blob/2018-May/test-scripts/katalon/01.ChangeSpeedControl.png" align="center" height="500" alt="Change Speed Control"/>
 
 ### Amending existing scripts
 
@@ -52,7 +52,7 @@ There is no easy way to do this, however it can be done.
 
 1. Firstly treat the smallest atomic unit as a Test Suite since you can copy suites but not the test cases within them
 2. Open the 'base' test suite that you wish to amend
-<img src="https://github.com/AusDVA/myservice-prototype/blob/2018-May/docs/images/katalon/02.Open.png" align="center" height="500" alt="Open Button"/><br/>
+<img src="https://github.com/AusDVA/myservice-prototype/blob/2018-May/test-scripts/katalon/02.Open.png" align="center" height="500" alt="Open Button"/><br/>
 3. Right-click on the test suite and 'save as' as the new suite's name (the name should reflect the new purpose)
 4. If required rename the suite's test cases that you wish to amend
 5. Add a new test case - it is a temporary container for the new steps
