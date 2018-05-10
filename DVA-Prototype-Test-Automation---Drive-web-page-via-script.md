@@ -58,4 +58,5 @@ There is no easy way to do this, however it can be done.
 5. Add a new test case - it is a temporary container for the new steps
 3. Record the new steps (and Stop)
 4. Go in to the new test case and copy each command one-by-one and paste in to the other test case
-5. Right-click on the new Test Suite and `Close Test Suite` and answer `Yes` to *Do you want to save this test suite?*
+5. Right click on the temporary test case and choose `Remove Test Case` and answer `No` to *Would you want to save this test suite?*
+5. Right-click on the new Test Suite and `Close Test Suite` and answer `Yes` to *Would you want to save this test suite?*
