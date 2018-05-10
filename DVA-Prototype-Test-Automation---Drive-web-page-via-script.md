@@ -48,6 +48,11 @@ Press the 'change speed button' and adjust.
 
 This is useful if an existing script is incomplete, or the existing script gets you to a "fork in the road" and you want to add new steps.  In which case you would want to copy the existing script with a new name indicating what it achieves in the app.
 
+There is no easy way to do this, however it can be done.
+1. Play the 'base' test case that you wish to add to
+2. Create a new test cases
+3. Record the new steps (and Stop)
+4. Go in to the new test case and copy each command one-by-one and paste in to the 'base' test case (or perhaps create a copy of that).
 ----
 # Questions
 
