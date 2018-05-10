@@ -40,7 +40,9 @@ This is useful if the script is being used for a demonstration either to a new c
 
 Press the 'change speed button' and adjust.
 
+<img src="https://github.com/AusDVA/myservice-prototype/blob/2018-May/docs/images/katalon/01.ChangeSpeed.png" align="center" height="500" alt="Change Speed Button"/>
 
+<img src="https://github.com/AusDVA/myservice-prototype/blob/2018-May/docs/images/katalon/01.ChangeSpeedControl.png" align="center" height="500" alt="Change Speed Control"/>
 
 ### Amending existing scripts
 
